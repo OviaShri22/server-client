@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Student List</h1>
+	<table th:if="${list !=null}">
+		<tr><th>Student Id</th><th>First Name</th><th>Last Name</th><th>DOB</th></tr>
+		<tr th:each="s:${list}">
+			<td th:text="${s.studentid}">Studentid</td>
+			<td th:text="${s.firstname}">firstname</td>
+			<td th:text="${s.lastname}">Lastname</td>
+			<td th:text="${s.dob}">dob</td>
+		</tr>
+	</table>
+</body>
+</html>
